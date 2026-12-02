@@ -1,0 +1,10 @@
+{
+  "skillOverrides": {
+    "llms-txt": "on",
+    "webmcp": "on",
+    "project-skill-trim": "off"
+  },
+  "enabledPlugins": {
+    "message-test@message-test": true
+  }
+}
